@@ -261,7 +261,7 @@ It provides:
 | [ZAP API Scan](https://www.zaproxy.org/docs/docker/api-scan/)                   | A ZAP add-on that automates API security scanning.                                             |
 | [RESTler](https://github.com/microsoft/restler-fuzzer)                          | Microsoft's open-source, stateful REST API fuzzer for automatically testing API security.      |
 | [GraphQL Shield](https://github.com/maticzav/graphql-shield)                    | A library for securing GraphQL APIs with fine-grained access control.                          |
-
+| [autored.ai](https://autored.ai) | Open-source automated red teaming for staging APIs - cloud-isolated AI pentests with reproducible curl-proof reports; free trial at trial.autored.ai. |
 
 ## 🤝 Contributing
 We welcome contributions from developers of all skill levels! Check out our [Contribution Guidelines](.github/CONTRIBUTING.md) to learn how you can contribute to *awesome-api-security-essentials*.
